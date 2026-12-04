@@ -1,0 +1,40 @@
+# ===== Maven 构建产物 =====
+target/
+*.class
+
+# ===== 本地私有配置，不上传 =====
+# 存放数据库密码等真实凭据，参考 README 的配置说明
+application-local.yml
+application-local.yaml
+.env
+
+# ===== 运行时生成，不上传 =====
+# 用户上传的商品图片 / 营业执照 / 身份证（换电脑后重新上传即可）
+upload/
+# 日志
+*.log
+logs/
+
+# ===== Trae IDE 生成的分享包与临时文件 =====
+.trae-html-share-packages/
+.trae/
+.screenshots/
+
+# ===== 个人材料 / 非源码文档，不上传 =====
+# docs 下为报告模板、报告副本等个人文档，不属于评阅所需源码
+docs/
+答辩展示指南.md
+
+# ===== IDE / 编辑器 =====
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.swp
+
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
